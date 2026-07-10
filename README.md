@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux Git Practice
 
 This repository is created for my first DevOps internship assessment.  
@@ -14,7 +15,7 @@ linux-git-practice/
 │   └── file_check.sh
 ├── linux-practice/
 │   └── linux_commands.md
-└── screenshots/
+
 ```
 
 ## Topics Covered
@@ -27,7 +28,7 @@ linux-git-practice/
 - Git repository initialization
 - Git add, commit, status, and log commands
 - GitHub repository usage
-- Additional DevOps tools such as Docker and Jenkins
+
 
 ## Bash Scripts
 
@@ -53,14 +54,14 @@ Run command:
 ./scripts/even_odd.sh
 ```
 
-### 3. file_check.sh
+### 3. file_exist.sh
 
 This script accepts a filename from the user and checks whether the file exists.
 
 Run command:
 
 ```bash
-./scripts/file_check.sh
+./scripts/file_exist.sh
 ```
 
 ## How to Run the Scripts
@@ -121,7 +122,7 @@ git push
 ## Screenshots
 
 Screenshots of practical command execution are added in the `screenshots` folder.  
-They include Linux commands, Bash script outputs, Git status, and Git commit history.
+They include Linux commands, Bash script outputs, and Git commands.
 
 ## Assessment Status
 
@@ -132,3 +133,7 @@ This repository is completed as part of Week 1 DevOps Internship Assessment.
 Name: Amna  
 Course: DevOps Internship  
 GitHub: https://github.com/amna85shahid
+=======
+# linux-git-practice
+First assignment of Devops Internship for Linux and Github practice
+>>>>>>> 548e03ad383c5ebd2c08273c44104922ec511076
